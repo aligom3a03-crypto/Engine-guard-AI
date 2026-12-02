@@ -24,8 +24,8 @@ import streamlit as st
 # =====================================================================================
 APP_NAME = "EngineGuard AI"
 TEAM = {
-    "university": {"en": "Your University", "ar": "اسم الجامعة"},
-    "department": {"en": "Aerospace / Computer Engineering Department", "ar": "قسم هندسة الطيران / الحاسبات والمعلومات"},
+    "university": {"en": "Zagazig National University"},
+    "department": {"en": "Aviation Information System / Computer Science", },
     "supervisor": {"en": "Supervisor name", "ar": "اسم المشرف"},
     "members": ["Student name 1", "Student name 2", "Student name 3"],
     "year": "2026",
