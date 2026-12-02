@@ -1,0 +1,28 @@
+# --- dependencies / build output
+node_modules/
+frontend/dist/
+.vercel/
+
+# --- Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# --- secrets / local config (there are no secrets in this project, but never commit them)
+.env
+.env.*
+!.env.example
+
+# --- OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# --- heavy, re-creatable training inputs (NOT needed by the web app; see ml/)
+data/*.txt
+data/FD001_windows_w30.npz
+deploy/

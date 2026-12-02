@@ -1,0 +1,48 @@
+{
+  "n_clients": 5,
+  "alpha": 0.5,
+  "clients": [
+    {
+      "client": 0,
+      "engines": 20,
+      "windows": 3391,
+      "val_rmse": 9.47082233428955,
+      "test_rmse": 16.205646514892578,
+      "test_score": 570.5753173828125
+    },
+    {
+      "client": 1,
+      "engines": 33,
+      "windows": 3990,
+      "val_rmse": 13.403715133666992,
+      "test_rmse": 14.490039825439453,
+      "test_score": 254.06373596191406
+    },
+    {
+      "client": 2,
+      "engines": 31,
+      "windows": 5164,
+      "val_rmse": 12.081646919250488,
+      "test_rmse": 13.969453811645508,
+      "test_score": 317.2606506347656
+    },
+    {
+      "client": 3,
+      "engines": 6,
+      "windows": 834,
+      "val_rmse": 7.569308280944824,
+      "test_rmse": 20.304527282714844,
+      "test_score": 1963.316162109375
+    },
+    {
+      "client": 4,
+      "engines": 10,
+      "windows": 1155,
+      "val_rmse": 16.00765609741211,
+      "test_rmse": 24.982133865356445,
+      "test_score": 1165.426025390625
+    }
+  ],
+  "mean_test_rmse": 17.990360260009766,
+  "mean_test_score": 854.1283782958984
+}

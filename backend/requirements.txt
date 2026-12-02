@@ -1,0 +1,3 @@
+# Local development: runtime dependencies (shared with Vercel) + the ASGI server.
+-r ../requirements.txt
+uvicorn[standard]>=0.30

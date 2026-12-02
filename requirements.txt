@@ -1,0 +1,3 @@
+# Runtime dependencies for the Vercel Python function (kept minimal to stay far below the bundle limit).
+fastapi>=0.115,<1
+numpy>=1.26,<3

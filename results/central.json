@@ -1,0 +1,8 @@
+{
+  "model": "GRU",
+  "subset": "FD001",
+  "best_epoch": 53,
+  "val_rmse": 12.51953411102295,
+  "test_rmse": 13.278196334838867,
+  "test_score": 302.11328125
+}

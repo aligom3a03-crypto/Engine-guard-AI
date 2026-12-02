@@ -1,0 +1,1 @@
+{"status": "ok", "version": "1.0.0", "models": ["central", "fedavg"], "files": {"test_data": true, "predictions": true, "quick_grid": true, "results": {"central.json": true, "local.json": true, "fedavg.json": true, "fedprox_experiments.json": true, "attacks_table.csv": true, "dp_table.csv": true, "compression_table.csv": true, "clients_scaling.csv": true}}}
